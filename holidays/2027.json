@@ -1,7 +1,7 @@
 {
   "year": 2027,
-  "updated": "2026-12-14",
-  "source": "holidays==0.110",
+  "updated": "2026-12-21",
+  "source": "holidays==0.111",
   "holidays": [
     {
       "date": "2027-01-01",
